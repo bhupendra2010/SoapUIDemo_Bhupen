@@ -25,7 +25,8 @@ public class SaucedemoCartSteps {
     }
     @Then("User add selected highest price item in cart.")
     public void user_add_selected_highest_price_item_in_cart() {
-    selectProductPage.selectHighestPrice();
+
+        selectProductPage.selectHighestPrice();
     }
 
 }
